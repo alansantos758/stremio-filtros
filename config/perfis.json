@@ -1,0 +1,45 @@
+{
+  "perfis": [
+    {
+      "id": "misterio-de-epoca",
+      "nome": "Mistério de época",
+      "generos": { "incluir": ["Mistério", "Crime", "Thriller"], "excluir": ["Comédia", "Animação", "Família"], "modo": "qualquer" },
+      "palavrasChave": { "incluir": ["victorian england", "19th century", "serial killer", "gothic", "detective"] },
+      "notaMinima": 6.2,
+      "votos": { "minimo": 50, "maximo": 15000 },
+      "ordem": "nota"
+    },
+    {
+      "id": "gotico-sombrio",
+      "nome": "Gótico e sombrio",
+      "generos": { "incluir": ["Terror", "Mistério"], "excluir": ["Comédia", "Animação", "Família"] },
+      "palavrasChave": { "incluir": ["gothic", "gothic horror", "haunted house", "occult"] },
+      "notaMinima": 6,
+      "votos": { "minimo": 50, "maximo": 10000 }
+    },
+    {
+      "id": "vampiros-elite",
+      "nome": "Vampiros, poder e elite",
+      "generos": { "excluir": ["Comédia", "Animação", "Família"] },
+      "palavrasChave": { "incluir": ["vampire"] },
+      "notaMinima": 5.8,
+      "votos": { "minimo": 30, "maximo": 20000 }
+    },
+    {
+      "id": "investigacao-pelo-mundo",
+      "nome": "Investigação pelo mundo",
+      "generos": { "incluir": ["Crime", "Mistério"], "excluir": ["Comédia", "Animação"] },
+      "idiomas": ["es", "fr", "ko", "de", "it", "da", "sv", "no", "pt"],
+      "notaMinima": 6.5,
+      "votos": { "minimo": 50, "maximo": 10000 }
+    },
+    {
+      "id": "sociedades-secretas",
+      "nome": "Sociedades secretas e cultos",
+      "generos": { "incluir": ["Mistério", "Thriller", "Terror"], "excluir": ["Comédia", "Animação", "Família"] },
+      "palavrasChave": { "incluir": ["secret society", "cult", "conspiracy"] },
+      "notaMinima": 6,
+      "votos": { "minimo": 50, "maximo": 15000 }
+    }
+  ]
+}

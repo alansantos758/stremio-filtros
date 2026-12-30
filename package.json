@@ -1,0 +1,14 @@
+{
+  "name": "stremio-filtros",
+  "version": "1.0.0",
+  "description": "Addon do Stremio com catálogos de filmes montados por filtros do TMDB",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "build": "node src/main.js"
+  }
+}
